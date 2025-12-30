@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Edu+SA+Beginner:wght@400..700&family=Lakki+Reddy&family=Lobster&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="guess.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="card">
+            <div class="front">
+                <h3>Guess a Number between 1-100</h3>
+                <br>
+
+                <input id="inp" type="number" placeholder="enter the digit" required><br>
+                <button class="btn" onclick="game(); flipCard()">Cheak</button>
+
+
+            </div>
+            <div class="back">
+                <p id="display"></p>
+                <button class="btn result" onclick="flipCard()"></button>
+            </div>
+
+
+        </div>
+    </div>
+
+    <script src="guess.js"></script>
+</body>
+
+</html>
